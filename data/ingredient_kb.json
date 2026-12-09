@@ -1,0 +1,2836 @@
+{
+  "glycolic_acid": {
+    "aliases": [
+      "glycolic",
+      "aha"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "wrinkles",
+      "uneven_texture",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "retinol",
+      "benzoyl_peroxide",
+      "vitamin_c"
+    ],
+    "notes": "Start low (5-10%). Use SPF. Strongest AHA."
+  },
+  "lactic_acid": {
+    "aliases": [
+      "lactic",
+      "aha"
+    ],
+    "treats": [
+      "pigmentation",
+      "dryness",
+      "dullness",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [
+      "retinol"
+    ],
+    "notes": "Gentler AHA, also hydrates."
+  },
+  "mandelic_acid": {
+    "aliases": [
+      "mandelic",
+      "aha"
+    ],
+    "treats": [
+      "acne",
+      "pigmentation",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [
+      "retinol"
+    ],
+    "notes": "Largest AHA molecule, gentle, good for darker skin tones."
+  },
+  "tartaric_acid": {
+    "aliases": [
+      "tartaric"
+    ],
+    "treats": [
+      "dullness",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antioxidant AHA, often used as pH adjuster."
+  },
+  "citric_acid": {
+    "aliases": [
+      "citric"
+    ],
+    "treats": [
+      "dullness",
+      "dark_spots"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Mild AHA, antioxidant, often used as pH adjuster."
+  },
+  "malic_acid": {
+    "aliases": [
+      "malic"
+    ],
+    "treats": [
+      "dullness",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentle AHA from apples, hydrating."
+  },
+  "salicylic_acid": {
+    "aliases": [
+      "bha",
+      "salicylic",
+      "beta hydroxy acid"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "whiteheads",
+      "enlarged_pores",
+      "oiliness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [
+      "retinol",
+      "other_exfoliants"
+    ],
+    "notes": "Oil-soluble, penetrates pores. 0.5-2% typical."
+  },
+  "betaine_salicylate": {
+    "aliases": [
+      "betaine salicylate",
+      "bha"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "oiliness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentler BHA derivative, good for sensitive-oily skin."
+  },
+  "gluconolactone": {
+    "aliases": [
+      "pha",
+      "polyhydroxy acid"
+    ],
+    "treats": [
+      "wrinkles",
+      "dullness",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentlest acid, humectant properties."
+  },
+  "lactobionic_acid": {
+    "aliases": [
+      "pha",
+      "lactobionic"
+    ],
+    "treats": [
+      "wrinkles",
+      "dullness",
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "PHA with strong antioxidant and moisturizing benefits."
+  },
+  "retinol": {
+    "aliases": [
+      "vitamin a",
+      "retinol"
+    ],
+    "treats": [
+      "wrinkles",
+      "acne",
+      "pigmentation",
+      "dark_spots",
+      "uneven_texture",
+      "enlarged_pores"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "aha",
+      "bha",
+      "vitamin_c",
+      "benzoyl_peroxide"
+    ],
+    "notes": "Gold standard anti-aging. Start low, use at night with SPF next day."
+  },
+  "retinaldehyde": {
+    "aliases": [
+      "retinal",
+      "retinaldehyde"
+    ],
+    "treats": [
+      "wrinkles",
+      "acne",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "aha",
+      "bha",
+      "vitamin_c"
+    ],
+    "notes": "One step closer to retinoic acid than retinol. More effective, less irritating."
+  },
+  "tretinoin": {
+    "aliases": [
+      "retinoic acid",
+      "retin-a"
+    ],
+    "treats": [
+      "wrinkles",
+      "acne",
+      "pigmentation",
+      "dark_spots"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily"
+    ],
+    "risk_level": "high",
+    "avoid_with": [
+      "aha",
+      "bha",
+      "vitamin_c",
+      "benzoyl_peroxide"
+    ],
+    "notes": "Prescription-strength retinoid. Most effective but most irritating."
+  },
+  "adapalene": {
+    "aliases": [
+      "differin"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "whiteheads"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "aha",
+      "bha"
+    ],
+    "notes": "Synthetic retinoid, more stable and less irritating than tretinoin."
+  },
+  "retinyl_palmitate": {
+    "aliases": [
+      "retinyl palmitate",
+      "vitamin a palmitate"
+    ],
+    "treats": [
+      "wrinkles",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentlest retinoid, good starter."
+  },
+  "bakuchiol": {
+    "aliases": [
+      "bakuchiol"
+    ],
+    "treats": [
+      "wrinkles",
+      "pigmentation",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Plant-based retinol alternative. Safe during pregnancy."
+  },
+  "ascorbic_acid": {
+    "aliases": [
+      "l-ascorbic acid",
+      "vitamin c",
+      "pure vitamin c"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "dullness",
+      "wrinkles",
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "niacinamide_high_conc",
+      "retinol",
+      "aha",
+      "bha"
+    ],
+    "notes": "Most researched form. Use AM with SPF. Unstable, keep in dark bottle. 10-20%."
+  },
+  "sodium_ascorbyl_phosphate": {
+    "aliases": [
+      "sap",
+      "vitamin c derivative"
+    ],
+    "treats": [
+      "pigmentation",
+      "acne",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stable, gentle vitamin C derivative with antibacterial properties."
+  },
+  "ascorbyl_glucoside": {
+    "aliases": [
+      "aa2g",
+      "vitamin c glucoside"
+    ],
+    "treats": [
+      "pigmentation",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stable, water-soluble vitamin C derivative."
+  },
+  "ethyl_ascorbic_acid": {
+    "aliases": [
+      "3-o-ethyl ascorbic acid"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stable and fast-penetrating vitamin C derivative."
+  },
+  "magnesium_ascorbyl_phosphate": {
+    "aliases": [
+      "map",
+      "vitamin c phosphate"
+    ],
+    "treats": [
+      "pigmentation",
+      "dullness",
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Hydrating vitamin C derivative, very gentle."
+  },
+  "niacinamide": {
+    "aliases": [
+      "vitamin b3",
+      "nicotinamide"
+    ],
+    "treats": [
+      "pigmentation",
+      "oiliness",
+      "acne",
+      "enlarged_pores",
+      "redness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "sensitive",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Well-tolerated, brightening, barrier-strengthening. 2-10% effective."
+  },
+  "panthenol": {
+    "aliases": [
+      "vitamin b5",
+      "d-panthenol",
+      "provitamin b5",
+      "dexpanthenol"
+    ],
+    "treats": [
+      "dryness",
+      "redness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "combination",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Humectant, wound healing, anti-inflammatory."
+  },
+  "tocopherol": {
+    "aliases": [
+      "vitamin e",
+      "alpha-tocopherol",
+      "tocopheryl acetate"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles",
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antioxidant, moisturizing, stabilizes vitamin C."
+  },
+  "tocotrienols": {
+    "aliases": [
+      "vitamin e tocotrienols"
+    ],
+    "treats": [
+      "wrinkles",
+      "sun_damage",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "More potent antioxidant form of vitamin E."
+  },
+  "vitamin_k": {
+    "aliases": [
+      "phytonadione",
+      "vitamin k1",
+      "phylloquinone"
+    ],
+    "treats": [
+      "dark_circles",
+      "redness",
+      "bruising"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "sensitive",
+      "dry",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Helps with under-eye circles and broken capillaries."
+  },
+  "copper_peptides": {
+    "aliases": [
+      "ghk-cu",
+      "copper tripeptide",
+      "copper peptide"
+    ],
+    "treats": [
+      "wrinkles",
+      "wound_healing",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [
+      "vitamin_c",
+      "aha",
+      "bha",
+      "retinol"
+    ],
+    "notes": "Promotes collagen, wound healing. Do not combine with direct acids or vitamin C."
+  },
+  "matrixyl": {
+    "aliases": [
+      "palmitoyl pentapeptide-4",
+      "matrixyl 3000",
+      "palmitoyl tripeptide-1"
+    ],
+    "treats": [
+      "wrinkles",
+      "fine_lines"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Collagen-boosting peptide. Well-tolerated."
+  },
+  "argireline": {
+    "aliases": [
+      "acetyl hexapeptide-3",
+      "acetyl hexapeptide-8"
+    ],
+    "treats": [
+      "wrinkles",
+      "fine_lines"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Botox-like peptide, reduces expression wrinkles."
+  },
+  "palmitoyl_tripeptide_1": {
+    "aliases": [
+      "pal-gqpr",
+      "biopeptide cl"
+    ],
+    "treats": [
+      "wrinkles",
+      "fine_lines"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stimulates collagen I and fibronectin."
+  },
+  "palmitoyl_tetrapeptide_7": {
+    "aliases": [
+      "pal-gqpr"
+    ],
+    "treats": [
+      "wrinkles",
+      "redness",
+      "inflammation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Anti-inflammatory peptide, reduces IL-6."
+  },
+  "carnosine": {
+    "aliases": [
+      "l-carnosine",
+      "beta-alanyl-l-histidine"
+    ],
+    "treats": [
+      "wrinkles",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antioxidant dipeptide, anti-glycation."
+  },
+  "hyaluronic_acid": {
+    "aliases": [
+      "ha",
+      "hyaluronan",
+      "sodium hyaluronate"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration",
+      "wrinkles",
+      "fine_lines"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Holds 1000x its weight in water. Use on damp skin. Multi-weight HA best."
+  },
+  "sodium_hyaluronate": {
+    "aliases": [
+      "hyaluronate",
+      "low molecular weight ha"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Smaller molecule than HA, penetrates deeper."
+  },
+  "glycerin": {
+    "aliases": [
+      "glycerol",
+      "vegetable glycerin"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "One of the most effective humectants. Found in nearly all moisturizers."
+  },
+  "urea": {
+    "aliases": [
+      "carbamide"
+    ],
+    "treats": [
+      "dryness",
+      "uneven_texture",
+      "keratosis"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [
+      "retinol"
+    ],
+    "notes": "Humectant + keratolytic at higher concentrations (10%+)."
+  },
+  "propanediol": {
+    "aliases": [
+      "1,3-propanediol"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Bio-based alternative to propylene glycol. Humectant + emollient."
+  },
+  "sodium_pca": {
+    "aliases": [
+      "na-pca",
+      "sodium pyrrolidone carboxylic acid"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Natural component of skin's NMF. Highly hygroscopic humectant."
+  },
+  "betaine": {
+    "aliases": [
+      "trimethylglycine"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Natural amino acid derivative, osmoprotectant."
+  },
+  "honey": {
+    "aliases": [
+      "manuka honey",
+      "mel"
+    ],
+    "treats": [
+      "dryness",
+      "acne",
+      "wound_healing"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Humectant, antibacterial (especially Manuka). Soothing."
+  },
+  "aloe_vera": {
+    "aliases": [
+      "aloe barbadensis",
+      "aloe",
+      "aloe leaf juice"
+    ],
+    "treats": [
+      "redness",
+      "dryness",
+      "sensitivity",
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Soothing, anti-inflammatory, hydrating."
+  },
+  "squalane": {
+    "aliases": [
+      "squalane",
+      "hydrogenated squalene"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Lightweight, non-comedogenic oil. Mimics skin's natural sebum."
+  },
+  "jojoba_oil": {
+    "aliases": [
+      "jojoba",
+      "simmondsia chinensis"
+    ],
+    "treats": [
+      "dryness",
+      "oiliness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Technically a wax ester. Mimics sebum, balances oil production."
+  },
+  "rosehip_oil": {
+    "aliases": [
+      "rosehip seed oil",
+      "rosa canina"
+    ],
+    "treats": [
+      "pigmentation",
+      "wrinkles",
+      "dryness",
+      "dark_spots"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich in vitamin A and linoleic acid. Anti-aging and brightening."
+  },
+  "argan_oil": {
+    "aliases": [
+      "argania spinosa",
+      "argan"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich in vitamin E and fatty acids. Non-comedogenic."
+  },
+  "marula_oil": {
+    "aliases": [
+      "sclerocarya birrea",
+      "marula"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Fast-absorbing, high in oleic acid and antioxidants."
+  },
+  "shea_butter": {
+    "aliases": [
+      "butyrospermum parkii",
+      "karite"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich emollient and occlusive. Contains cinnamic acid esters (mild UV protection)."
+  },
+  "coconut_oil": {
+    "aliases": [
+      "cocos nucifera",
+      "coconut"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Highly comedogenic for many. Best for body, not face. High in lauric acid."
+  },
+  "sunflower_seed_oil": {
+    "aliases": [
+      "helianthus annuus",
+      "sunflower oil"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich in linoleic acid. Barrier-repairing. Non-comedogenic."
+  },
+  "avocado_oil": {
+    "aliases": [
+      "persea gratissima"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich in oleic acid, vitamins A, D, E. Heavy, better for dry skin."
+  },
+  "grapeseed_oil": {
+    "aliases": [
+      "vitis vinifera"
+    ],
+    "treats": [
+      "oiliness",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "High in linoleic acid, lightweight, anti-inflammatory."
+  },
+  "hemp_seed_oil": {
+    "aliases": [
+      "cannabis sativa seed oil"
+    ],
+    "treats": [
+      "dryness",
+      "redness",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Perfect omega 6:3 ratio. Anti-inflammatory, non-comedogenic."
+  },
+  "evening_primrose_oil": {
+    "aliases": [
+      "oenothera biennis"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Rich in GLA. Anti-inflammatory. Good for eczema-prone skin."
+  },
+  "tamanu_oil": {
+    "aliases": [
+      "calophyllum inophyllum"
+    ],
+    "treats": [
+      "acne",
+      "dark_spots",
+      "wound_healing"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antibacterial, anti-inflammatory. Promotes wound healing."
+  },
+  "ceramide_np": {
+    "aliases": [
+      "ceramide 3",
+      "ceramide np"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive",
+      "normal",
+      "combination",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Essential skin barrier lipid. Restores moisture barrier."
+  },
+  "ceramide_ap": {
+    "aliases": [
+      "ceramide 6 ii",
+      "ceramide 6-ii"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Barrier lipid, also has gentle exfoliating properties."
+  },
+  "ceramide_eop": {
+    "aliases": [
+      "ceramide 1",
+      "ceramide eop"
+    ],
+    "treats": [
+      "dryness",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Longest-chain ceramide, critical for barrier integrity."
+  },
+  "cholesterol": {
+    "aliases": [
+      "cholesterol"
+    ],
+    "treats": [
+      "dryness",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Essential barrier lipid. Works synergistically with ceramides."
+  },
+  "phytosphingosine": {
+    "aliases": [
+      "phytosphingosine"
+    ],
+    "treats": [
+      "acne",
+      "sensitivity",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Ceramide precursor. Anti-inflammatory and antimicrobial."
+  },
+  "linoleic_acid": {
+    "aliases": [
+      "vitamin f",
+      "omega-6"
+    ],
+    "treats": [
+      "acne",
+      "dryness",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Acne-prone skin is often deficient. Lightweight, non-comedogenic."
+  },
+  "petrolatum": {
+    "aliases": [
+      "petroleum jelly",
+      "vaseline"
+    ],
+    "treats": [
+      "dryness",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gold standard occlusive. 99% effective moisture barrier. Not comedogenic despite myths."
+  },
+  "dimethicone": {
+    "aliases": [
+      "polydimethylsiloxane",
+      "pdms",
+      "silicone"
+    ],
+    "treats": [
+      "dryness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Silicone-based occlusive. Smooth finish, non-comedogenic."
+  },
+  "beeswax": {
+    "aliases": [
+      "cera alba"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Natural occlusive. Can be comedogenic for some."
+  },
+  "lanolin": {
+    "aliases": [
+      "wool wax",
+      "lanoline"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Excellent emollient/occlusive but common allergen. Avoid if sensitive."
+  },
+  "mineral_oil": {
+    "aliases": [
+      "paraffinum liquidum",
+      "liquid paraffin"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Non-comedogenic occlusive. Cosmetic-grade is highly purified and safe."
+  },
+  "arbutin": {
+    "aliases": [
+      "beta-arbutin"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Natural hydroquinone derivative from bearberry. Gentle but effective."
+  },
+  "alpha_arbutin": {
+    "aliases": [
+      "alpha arbutin",
+      "4-hydroxyphenyl alpha-glucopyranoside"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "More stable and effective than beta-arbutin. 1-2% concentration."
+  },
+  "kojic_acid": {
+    "aliases": [
+      "kojic"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Tyrosinase inhibitor. Can cause contact dermatitis in sensitive skin."
+  },
+  "tranexamic_acid": {
+    "aliases": [
+      "tranexamic",
+      "txa"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "redness",
+      "melasma"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Excellent for melasma. Works well with other brighteners. Very well-tolerated."
+  },
+  "glutathione": {
+    "aliases": [
+      "l-glutathione",
+      "gsh"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Master antioxidant. Inhibits melanin synthesis."
+  },
+  "n_acetyl_glucosamine": {
+    "aliases": [
+      "nag",
+      "n-acetyl glucosamine"
+    ],
+    "treats": [
+      "pigmentation",
+      "wrinkles",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Works synergistically with niacinamide for brightening."
+  },
+  "hydroquinone": {
+    "aliases": [
+      "hq",
+      "1,4-benzenediol"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "melasma"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "high",
+    "avoid_with": [
+      "benzoyl_peroxide"
+    ],
+    "notes": "Most effective depigmenting agent. Prescription in many countries. Limit use to 3 months."
+  },
+  "azelaic_acid": {
+    "aliases": [
+      "azelaic",
+      "nonanedioic acid"
+    ],
+    "treats": [
+      "acne",
+      "redness",
+      "pigmentation",
+      "rosacea"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Anti-inflammatory, antibacterial, brightening. Safe in pregnancy. 10-20%."
+  },
+  "allantoin": {
+    "aliases": [
+      "allantoin",
+      "comfrey extract"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Soothes, promotes cell turnover, moisturizes."
+  },
+  "bisabolol": {
+    "aliases": [
+      "alpha-bisabolol",
+      "levomenol"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "inflammation"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Derived from chamomile. Anti-irritant, enhances absorption."
+  },
+  "madecassoside": {
+    "aliases": [
+      "madecassoside"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "wound_healing",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Active from centella asiatica. Promotes collagen synthesis."
+  },
+  "colloidal_oatmeal": {
+    "aliases": [
+      "avena sativa",
+      "oatmeal"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "dryness",
+      "eczema"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "FDA-recognized skin protectant. Anti-itch, barrier-strengthening."
+  },
+  "calendula_extract": {
+    "aliases": [
+      "calendula officinalis",
+      "marigold extract"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "wound_healing"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Anti-inflammatory, promotes wound healing."
+  },
+  "chamomile_extract": {
+    "aliases": [
+      "matricaria chamomilla",
+      "chamomile",
+      "bisabolol"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Soothing, anti-inflammatory. Can cause reactions in ragweed-allergic individuals."
+  },
+  "licorice_root_extract": {
+    "aliases": [
+      "glycyrrhiza glabra",
+      "glabridin",
+      "liquiritin"
+    ],
+    "treats": [
+      "pigmentation",
+      "redness",
+      "dark_spots",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal",
+      "dry",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Brightening + soothing. Inhibits tyrosinase."
+  },
+  "centella_asiatica": {
+    "aliases": [
+      "cica",
+      "gotu kola",
+      "tiger grass",
+      "asiaticoside"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "wrinkles",
+      "wound_healing",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Promotes collagen, soothes inflammation. K-beauty staple."
+  },
+  "green_tea_extract": {
+    "aliases": [
+      "camellia sinensis",
+      "egcg",
+      "epigallocatechin gallate"
+    ],
+    "treats": [
+      "redness",
+      "oiliness",
+      "acne",
+      "wrinkles",
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Powerful antioxidant, anti-inflammatory, sebum-regulating."
+  },
+  "tea_tree_oil": {
+    "aliases": [
+      "melaleuca alternifolia",
+      "tea tree"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "whiteheads"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Natural antiseptic. Must be diluted (5% max). Can irritate sensitive skin."
+  },
+  "witch_hazel": {
+    "aliases": [
+      "hamamelis virginiana"
+    ],
+    "treats": [
+      "oiliness",
+      "enlarged_pores",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Natural astringent. Alcohol-free versions preferred. Can be drying."
+  },
+  "rosemary_extract": {
+    "aliases": [
+      "rosmarinus officinalis"
+    ],
+    "treats": [
+      "oiliness",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antioxidant, antimicrobial. Often used as natural preservative."
+  },
+  "turmeric_extract": {
+    "aliases": [
+      "curcuma longa",
+      "curcumin"
+    ],
+    "treats": [
+      "pigmentation",
+      "redness",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Anti-inflammatory, brightening. Can temporarily stain skin yellow."
+  },
+  "rice_bran_extract": {
+    "aliases": [
+      "oryza sativa",
+      "rice extract",
+      "rice water"
+    ],
+    "treats": [
+      "pigmentation",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Brightening, antioxidant, gentle. Traditional Asian skincare ingredient."
+  },
+  "soy_extract": {
+    "aliases": [
+      "glycine soja",
+      "soybean extract"
+    ],
+    "treats": [
+      "pigmentation",
+      "wrinkles",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Contains isoflavones. Brightening, antioxidant, estrogenic properties."
+  },
+  "mugwort_extract": {
+    "aliases": [
+      "artemisia vulgaris",
+      "mugwort"
+    ],
+    "treats": [
+      "redness",
+      "sensitivity",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "K-beauty soothing ingredient. Anti-inflammatory, antioxidant."
+  },
+  "heartleaf_extract": {
+    "aliases": [
+      "houttuynia cordata",
+      "heartleaf"
+    ],
+    "treats": [
+      "acne",
+      "redness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "K-beauty antibacterial soothing ingredient."
+  },
+  "willow_bark_extract": {
+    "aliases": [
+      "salix alba",
+      "willow bark"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "oiliness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Natural salicin source. Gentler than salicylic acid."
+  },
+  "galactomyces_ferment_filtrate": {
+    "aliases": [
+      "galactomyces",
+      "gff",
+      "pitera"
+    ],
+    "treats": [
+      "pigmentation",
+      "dullness",
+      "wrinkles",
+      "enlarged_pores"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "SK-II's hero ingredient. Brightening, anti-aging."
+  },
+  "saccharomyces_ferment_filtrate": {
+    "aliases": [
+      "saccharomyces",
+      "yeast ferment"
+    ],
+    "treats": [
+      "dullness",
+      "wrinkles",
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Brightening, hydrating ferment. Rich in vitamins and amino acids."
+  },
+  "bifida_ferment_lysate": {
+    "aliases": [
+      "bifida",
+      "bifidobacterium"
+    ],
+    "treats": [
+      "sensitivity",
+      "wrinkles",
+      "barrier_damage"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Probiotic-derived. Strengthens skin barrier, anti-aging."
+  },
+  "lactobacillus_ferment": {
+    "aliases": [
+      "lactobacillus",
+      "probiotic ferment"
+    ],
+    "treats": [
+      "sensitivity",
+      "acne",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Probiotic. Balances skin microbiome, soothes."
+  },
+  "ferulic_acid": {
+    "aliases": [
+      "ferulic"
+    ],
+    "treats": [
+      "sun_damage",
+      "wrinkles",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stabilizes and boosts efficacy of vitamins C and E. Best in CE Ferulic combo."
+  },
+  "resveratrol": {
+    "aliases": [
+      "trans-resveratrol"
+    ],
+    "treats": [
+      "wrinkles",
+      "sun_damage",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Polyphenol antioxidant from grapes. Anti-aging, protective."
+  },
+  "coenzyme_q10": {
+    "aliases": [
+      "coq10",
+      "ubiquinone"
+    ],
+    "treats": [
+      "wrinkles",
+      "sun_damage",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Cellular energy antioxidant. Declines with age. Anti-wrinkle."
+  },
+  "astaxanthin": {
+    "aliases": [
+      "astaxanthin"
+    ],
+    "treats": [
+      "wrinkles",
+      "sun_damage",
+      "pigmentation"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Carotenoid 6000x more potent than vitamin C as antioxidant."
+  },
+  "alpha_lipoic_acid": {
+    "aliases": [
+      "ala",
+      "thioctic acid"
+    ],
+    "treats": [
+      "wrinkles",
+      "enlarged_pores",
+      "dullness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Universal antioxidant (water + fat soluble). Can sting sensitive skin."
+  },
+  "benzoyl_peroxide": {
+    "aliases": [
+      "bp",
+      "bpo",
+      "benzoyl peroxide"
+    ],
+    "treats": [
+      "acne",
+      "inflammatory_acne",
+      "blackheads",
+      "whiteheads"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "retinol",
+      "vitamin_c",
+      "aha",
+      "bha"
+    ],
+    "notes": "Kills acne bacteria. Start at 2.5%. Very drying, bleaches fabrics."
+  },
+  "sulfur": {
+    "aliases": [
+      "sulphur",
+      "precipitated sulfur"
+    ],
+    "treats": [
+      "acne",
+      "blackheads",
+      "oiliness",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "retinol"
+    ],
+    "notes": "Antibacterial and keratolytic. Drying. Unpleasant smell."
+  },
+  "zinc": {
+    "aliases": [
+      "zinc oxide",
+      "zinc gluconate",
+      "zinc pca"
+    ],
+    "treats": [
+      "acne",
+      "redness",
+      "oiliness",
+      "inflammation"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Anti-inflammatory, sebum-regulating, antimicrobial."
+  },
+  "kaolin_clay": {
+    "aliases": [
+      "kaolin",
+      "china clay",
+      "white clay"
+    ],
+    "treats": [
+      "oiliness",
+      "blackheads",
+      "enlarged_pores"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentle clay for absorbing excess oil. Less drying than bentonite."
+  },
+  "bentonite_clay": {
+    "aliases": [
+      "bentonite",
+      "montmorillonite"
+    ],
+    "treats": [
+      "oiliness",
+      "blackheads",
+      "enlarged_pores"
+    ],
+    "skin_type_affinity": [
+      "oily"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Strong oil-absorbing clay. Can be very drying for non-oily skin."
+  },
+  "neem_extract": {
+    "aliases": [
+      "azadirachta indica",
+      "neem"
+    ],
+    "treats": [
+      "acne",
+      "inflammation"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antibacterial, anti-inflammatory. Traditional Ayurvedic ingredient."
+  },
+  "adenosine": {
+    "aliases": [
+      "adenosine"
+    ],
+    "treats": [
+      "wrinkles",
+      "fine_lines"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stimulates collagen. Anti-wrinkle. Very well-tolerated. K-beauty staple."
+  },
+  "snail_mucin": {
+    "aliases": [
+      "snail secretion filtrate",
+      "snail extract",
+      "helix aspersa"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles",
+      "acne",
+      "pigmentation",
+      "wound_healing"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Contains glycoproteins, HA, glycolic acid naturally. Multi-benefit."
+  },
+  "propolis": {
+    "aliases": [
+      "propolis extract",
+      "bee propolis"
+    ],
+    "treats": [
+      "acne",
+      "redness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Bee-derived. Anti-inflammatory, antibacterial. Avoid if allergic to bees."
+  },
+  "royal_jelly": {
+    "aliases": [
+      "royal jelly extract"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Nutrient-rich. Can cause allergic reactions. Avoid if allergic to bees."
+  },
+  "epidermal_growth_factor": {
+    "aliases": [
+      "egf",
+      "sh-oligopeptide-1"
+    ],
+    "treats": [
+      "wrinkles",
+      "wound_healing"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Promotes cell renewal. Controversial - some concern about stimulating abnormal cells."
+  },
+  "caffeine": {
+    "aliases": [
+      "caffeine",
+      "1,3,7-trimethylxanthine"
+    ],
+    "treats": [
+      "dark_circles",
+      "puffiness",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Vasoconstrictor, reduces puffiness and dark circles. Antioxidant."
+  },
+  "zinc_oxide": {
+    "aliases": [
+      "zinc oxide",
+      "zno"
+    ],
+    "treats": [
+      "sun_damage",
+      "redness",
+      "sensitivity"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Broad-spectrum UVA+UVB. Physical/mineral filter. Non-irritating. Can leave white cast."
+  },
+  "titanium_dioxide": {
+    "aliases": [
+      "titanium dioxide",
+      "tio2",
+      "ci 77891"
+    ],
+    "treats": [
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "dry",
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Physical UVB+some UVA filter. Non-irritating. Often paired with zinc oxide."
+  },
+  "avobenzone": {
+    "aliases": [
+      "butyl methoxydibenzoylmethane",
+      "parsol 1789"
+    ],
+    "treats": [
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "octinoxate"
+    ],
+    "notes": "Best chemical UVA filter. Degrades in sun unless stabilized."
+  },
+  "octinoxate": {
+    "aliases": [
+      "ethylhexyl methoxycinnamate",
+      "octyl methoxycinnamate"
+    ],
+    "treats": [
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [
+      "avobenzone"
+    ],
+    "notes": "UVB filter. Destabilizes avobenzone. Potential endocrine disruptor. Reef-toxic."
+  },
+  "oxybenzone": {
+    "aliases": [
+      "benzophenone-3"
+    ],
+    "treats": [
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily"
+    ],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Broad-spectrum but controversial. Potential endocrine disruptor. Reef-toxic. Banned in Hawaii."
+  },
+  "homosalate": {
+    "aliases": [
+      "homosalate",
+      "hms"
+    ],
+    "treats": [
+      "sun_damage"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "UVB filter. Potential endocrine disruptor at high concentrations."
+  },
+  "papain": {
+    "aliases": [
+      "papain",
+      "papaya enzyme"
+    ],
+    "treats": [
+      "dullness",
+      "uneven_texture",
+      "blackheads"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentle enzyme exfoliant from papaya. Good for sensitive skin."
+  },
+  "bromelain": {
+    "aliases": [
+      "bromelain",
+      "pineapple enzyme"
+    ],
+    "treats": [
+      "dullness",
+      "uneven_texture"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Gentle enzyme exfoliant from pineapple."
+  },
+  "cetearyl_alcohol": {
+    "aliases": [
+      "cetearyl alcohol",
+      "cetostearyl alcohol"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Fatty alcohol emollient/emulsifier. NOT drying like simple alcohols."
+  },
+  "cetyl_alcohol": {
+    "aliases": [
+      "cetyl alcohol",
+      "palmityl alcohol"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Fatty alcohol. Emollient and thickener. Non-irritating."
+  },
+  "fragrance": {
+    "aliases": [
+      "parfum",
+      "fragrance",
+      "aroma"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Leading cause of contact dermatitis. Avoid if sensitive. No skincare benefit."
+  },
+  "alcohol_denat": {
+    "aliases": [
+      "alcohol denat.",
+      "sd alcohol",
+      "denatured alcohol",
+      "alcohol"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Drying, disrupts barrier. Small amounts in formulation OK but avoid as top ingredient."
+  },
+  "sodium_lauryl_sulfate": {
+    "aliases": [
+      "sls",
+      "sodium lauryl sulfate"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Harsh surfactant. Strips skin barrier. Avoid in face cleansers."
+  },
+  "sodium_laureth_sulfate": {
+    "aliases": [
+      "sles",
+      "sodium laureth sulfate"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Milder than SLS but still potentially irritating. Avoid if sensitive."
+  },
+  "methylisothiazolinone": {
+    "aliases": [
+      "mi",
+      "methylisothiazolinone"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Preservative. Very common allergen. Banned in leave-on products in EU."
+  },
+  "formaldehyde": {
+    "aliases": [
+      "formaldehyde",
+      "formalin"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Known carcinogen and sensitizer. Mostly phased out."
+  },
+  "dmdm_hydantoin": {
+    "aliases": [
+      "dmdm hydantoin"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Formaldehyde-releasing preservative. Avoid if sensitive."
+  },
+  "linalool": {
+    "aliases": [
+      "linalool"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Fragrance component found in essential oils. Can oxidize and become sensitizing."
+  },
+  "limonene": {
+    "aliases": [
+      "d-limonene",
+      "limonene"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Fragrance component from citrus. Can cause irritation/sensitization when oxidized."
+  },
+  "eugenol": {
+    "aliases": [
+      "eugenol"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Found in clove oil. Common fragrance allergen."
+  },
+  "cinnamal": {
+    "aliases": [
+      "cinnamaldehyde",
+      "cinnamal"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "high",
+    "avoid_with": [],
+    "notes": "Fragrance allergen from cinnamon. Common contact sensitizer."
+  },
+  "essential_oils": {
+    "aliases": [
+      "essential oil",
+      "eo"
+    ],
+    "treats": [],
+    "skin_type_affinity": [],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Concentrated plant volatiles. Can cause irritation and photosensitivity. Avoid on sensitive skin."
+  },
+  "caprylic_capric_triglyceride": {
+    "aliases": [
+      "cct",
+      "caprylic triglyceride"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination",
+      "sensitive",
+      "oily"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Lightweight coconut-derived emollient. Non-comedogenic."
+  },
+  "isopropyl_myristate": {
+    "aliases": [
+      "ipm",
+      "isopropyl myristate"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Emollient and penetration enhancer. Comedogenic rating 5 - avoid if acne-prone."
+  },
+  "cyclomethicone": {
+    "aliases": [
+      "cyclopentasiloxane",
+      "cyclomethicone"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Volatile silicone. Evaporates, leaves smooth finish. Non-comedogenic."
+  },
+  "thiamidol": {
+    "aliases": [
+      "isobutylamido thiazolyl resorcinol"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Patented by Beiersdorf. Tyrosinase inhibitor, clinically proven for dark spots."
+  },
+  "cysteamine": {
+    "aliases": [
+      "cysteamine hcl"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "melasma"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Potent depigmenting agent. Unpleasant sulfur smell. Effective for melasma."
+  },
+  "stearic_acid": {
+    "aliases": [
+      "stearic acid",
+      "octadecanoic acid"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry",
+      "normal"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Fatty acid emollient/surfactant. Cleansing and softening."
+  },
+  "oleic_acid": {
+    "aliases": [
+      "oleic acid",
+      "omega-9"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry"
+    ],
+    "risk_level": "moderate",
+    "avoid_with": [],
+    "notes": "Penetration enhancer. Can be comedogenic. Better for very dry skin."
+  },
+  "castor_oil": {
+    "aliases": [
+      "ricinus communis",
+      "castor"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Thick emollient, anti-inflammatory. Often in lip products."
+  },
+  "butylene_glycol": {
+    "aliases": [
+      "1,3-butanediol",
+      "bg"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Lightweight humectant and penetration enhancer. Very common in K-beauty."
+  },
+  "pentylene_glycol": {
+    "aliases": [
+      "1,2-pentanediol"
+    ],
+    "treats": [
+      "dryness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Humectant with antimicrobial properties. Preservative booster."
+  },
+  "trehalose": {
+    "aliases": [
+      "trehalose",
+      "mycose"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Sugar-derived humectant. Protects cells from dehydration stress."
+  },
+  "saccharide_isomerate": {
+    "aliases": [
+      "pentavitin"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "sensitive",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Plant sugar complex that binds to skin. 72h hydration."
+  },
+  "polyglutamic_acid": {
+    "aliases": [
+      "pga",
+      "gamma-polyglutamic acid"
+    ],
+    "treats": [
+      "dryness",
+      "dehydration",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Holds 5000x its weight in water (more than HA). Film-forming hydrator."
+  },
+  "ethylhexylglycerin": {
+    "aliases": [
+      "ethylhexylglycerin",
+      "octoxyglycerin"
+    ],
+    "treats": [],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Preservative booster and skin-conditioning agent. Generally well-tolerated."
+  },
+  "phenoxyethanol": {
+    "aliases": [
+      "phenoxyethanol",
+      "2-phenoxyethanol"
+    ],
+    "treats": [],
+    "skin_type_affinity": [
+      "normal",
+      "oily",
+      "combination",
+      "dry"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Common broad-spectrum preservative. Safe at typical 1% concentration."
+  },
+  "tocopheryl_acetate": {
+    "aliases": [
+      "vitamin e acetate",
+      "tocopheryl acetate"
+    ],
+    "treats": [
+      "dryness",
+      "wrinkles"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "dry",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Stable form of vitamin E. Must convert to tocopherol on skin."
+  },
+  "retinyl_retinoate": {
+    "aliases": [
+      "retinyl retinoate"
+    ],
+    "treats": [
+      "wrinkles",
+      "pigmentation",
+      "acne"
+    ],
+    "skin_type_affinity": [
+      "sensitive",
+      "normal",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Hybrid retinoid (retinol ester of retinoic acid). Effective yet gentle."
+  },
+  "tranexamic_acid_topical": {
+    "aliases": [
+      "topical txa"
+    ],
+    "treats": [
+      "pigmentation",
+      "dark_spots",
+      "melasma",
+      "redness"
+    ],
+    "skin_type_affinity": [
+      "normal",
+      "sensitive",
+      "dry",
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Topical form safe for all skin types. Works by inhibiting plasmin."
+  },
+  "piroctone_olamine": {
+    "aliases": [
+      "piroctone olamine",
+      "octopirox"
+    ],
+    "treats": [
+      "acne",
+      "seborrheic_dermatitis"
+    ],
+    "skin_type_affinity": [
+      "oily",
+      "combination"
+    ],
+    "risk_level": "low",
+    "avoid_with": [],
+    "notes": "Antifungal. Effective against dandruff and fungal acne."
+  }
+}

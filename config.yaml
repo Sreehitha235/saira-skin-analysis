@@ -1,0 +1,216 @@
+# ═══════════════════════════════════════════════════════════════
+# SAIRA — Skin Analysis & Intelligent Recommendation Agent
+# Central Configuration File
+# ═══════════════════════════════════════════════════════════════
+
+# ─── Data Paths ──────────────────────────────────────────────
+data:
+  raw_images_dir: "../dataset"                        # Original image dataset (folder-per-class)
+  raw_products_csv: "../Ingrediants/product_info.csv" # Sephora product CSV
+  raw_reviews_dir: "../Ingrediants"                   # Reviews CSV directory
+  processed_dir: "data/processed"
+  clean_products_csv: "data/processed/products_clean.csv"
+  ingredient_kb_path: "data/ingredient_kb.json"
+  labels_csv: "data/processed/labels.csv"             # Generated multi-label CSV
+
+# ─── Class Mapping ───────────────────────────────────────────
+classes:
+  # Maps dataset folder names → internal concern labels
+  folder_to_concern:
+    "Acne": "acne"
+    "inflammatory acne": "inflammatory_acne"
+    "non inflammatory acne black heads": "blackheads"
+    "non inflammatory acne white heads": "whiteheads"
+    "pigmentation": "pigmentation"
+    "dark spots": "dark_spots"
+    "Redness": "redness"
+    "wrinkles": "wrinkles"
+
+  # Regression heads (severity 0–1)
+  regression_heads:
+    - "acne"
+    - "pigmentation"
+    - "redness"
+    - "wrinkles"
+
+  # Classification head
+  skin_types:
+    - "Normal"
+    - "Dry"
+    - "Oily"
+    - "Combination"
+    - "Sensitive"
+
+  # Concern-to-head mapping (maps 8 dataset classes to 4 regression heads)
+  concern_to_head:
+    "acne": "acne"
+    "inflammatory_acne": "acne"
+    "blackheads": "acne"
+    "whiteheads": "acne"
+    "pigmentation": "pigmentation"
+    "dark_spots": "pigmentation"
+    "redness": "redness"
+    "wrinkles": "wrinkles"
+
+# ─── Image Preprocessing ────────────────────────────────────
+preprocessing:
+  image_size: 224
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  clahe_clip_limit: 2.0
+  clahe_grid_size: 8
+  face_detection_confidence: 0.5
+
+# ─── Data Split ──────────────────────────────────────────────
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  stratify_column: "primary_concern"   # Stratify on the main folder label
+
+# ─── Augmentation ────────────────────────────────────────────
+augmentation:
+  horizontal_flip_prob: 0.5
+  brightness_contrast:
+    brightness_limit: 0.2
+    contrast_limit: 0.2
+    prob: 0.4
+  gauss_noise:
+    var_limit: [10.0, 50.0]
+    prob: 0.3
+  hue_saturation:
+    hue_shift_limit: 15
+    sat_shift_limit: 25
+    val_shift_limit: 15
+    prob: 0.3
+  grid_distortion:
+    num_steps: 5
+    distort_limit: 0.3
+    prob: 0.2
+
+# ─── Model Architecture ─────────────────────────────────────
+model:
+  backbone: "efficientnet_b3"          # timm model name
+  pretrained: true
+  frozen_blocks: 7                   # Freeze first N blocks
+  dropout_rate: 0.3
+  head_hidden_dim: 256
+  num_skin_types: 5
+
+# ─── Training Hyperparameters ────────────────────────────────
+training:
+  batch_size: 32
+  num_epochs: 5
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  optimizer: "adamw"
+  scheduler: "cosine_annealing"
+  scheduler_t_max: 100                 # Same as num_epochs
+  early_stopping_patience: 10
+  use_mixed_precision: true
+  num_workers: 0
+  pin_memory: true
+
+  # Multi-task loss weights
+  loss_weights:
+    acne: 1.0
+    pigmentation: 1.0
+    redness: 1.0
+    wrinkles: 1.0
+    skin_type: 1.5                     # Slightly higher for classification
+  
+  # Focal loss settings
+  focal_loss:
+    enabled: true
+    alpha: 0.25
+    gamma: 2.0
+
+# ─── Checkpointing ──────────────────────────────────────────
+checkpointing:
+  checkpoint_dir: "checkpoints"
+  best_model_filename: "best_model.pth"
+  save_every_n_epochs: 5
+
+# ─── Evaluation ──────────────────────────────────────────────
+evaluation:
+  report_path: "checkpoints/evaluation_report.json"
+  grad_cam_target_layer: "features"    # EfficientNet last conv layer
+  grad_cam_output_dir: "checkpoints/grad_cam"
+  num_grad_cam_samples: 10
+
+# ─── Product Retrieval ───────────────────────────────────────
+retrieval:
+  top_k: 20
+  min_rating: 3.0
+  skincare_categories:
+    - "Skincare"
+    - "Bath & Body"
+  excluded_categories:
+    - "Fragrance"
+    - "Makeup"
+    - "Hair"
+    - "Tools & Brushes"
+
+# ─── Safety Agent ────────────────────────────────────────────
+safety:
+  min_safety_score: 0.6
+  hard_blacklist_ingredients:
+    sensitive:
+      - "fragrance"
+      - "parfum"
+      - "alcohol denat"
+      - "alcohol denat."
+      - "methylisothiazolinone"
+      - "methylchloroisothiazolinone"
+      - "sodium lauryl sulfate"
+      - "essential oil"
+    dry:
+      - "alcohol denat"
+      - "alcohol denat."
+      - "witch hazel"
+      - "salicylic acid"       # high concentration problematic
+      - "benzoyl peroxide"
+    oily:
+      - "mineral oil"
+      - "petrolatum"
+      - "coconut oil"
+      - "isopropyl myristate"
+    combination: []
+    normal: []
+
+# ─── Recommendation Agent ────────────────────────────────────
+recommendation:
+  scoring_weights:
+    ingredient_match: 0.40
+    safety_score: 0.30
+    rating: 0.20
+    review_count: 0.10
+  max_per_category: 2                  # Diversity constraint
+  top_k: 10
+  max_products_per_routine: 3          # AM/PM routine limit
+
+# ─── Explainability Agent ───────────────────────────────────
+explainability:
+  severity_labels:
+    high: 0.6
+    moderate: 0.3
+    low: 0.0
+
+# ─── API Settings ────────────────────────────────────────────
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:8501"          # Streamlit default
+    - "http://localhost:3000"
+    - "*"
+  max_upload_size_mb: 10
+
+# ─── UI Settings ─────────────────────────────────────────────
+ui:
+  title: "SAIRA — AI Skin Analysis"
+  primary_color: "#7C3AED"
+  background_color: "#FAFAFA"
+  text_color: "#1F2937"
+  font: "Inter"
